@@ -1,0 +1,32 @@
+/* propos debut ----------------*/
+.histoireImge {
+    height: 15rem;
+    width: auto;
+    border-radius: 1rem;
+}
+
+/* propos fin ----------------*/
+
+.imgNoel {
+    height: 20rem;
+    width: auto;
+    border-radius: 1rem;
+}
+
+/*img footer ----------------------------------------*/
+
+.custom-imgFooter {
+    width: 100%;
+    height: 50px !important; /* plus petit pour footer */
+    object-fit: cover;
+    border-radius: 4px;
+    opacity: 0.85; /* léger effet discret */
+    transition: all 0.3s ease;
+}
+
+.custom-imgFooter:hover {
+    opacity: 1;
+    transform: scale(1.05); /* petit zoom au hover */
+}
+
+/*---------------------------------------------*/
